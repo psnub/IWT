@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 4
+Files Included: Practical_4.html
+
+Aim:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Concepts Used / Relevant Details:
+Ordered lists (<ol>), unordered lists (<ul>), nested lists, HTML tables, anchor navigation links, and external hyperlinks.
