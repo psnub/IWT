@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 11
+Files Included: Practical_11.html, Practical_11.css
+
+Aim:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Concepts Used / Relevant Details:
+Inline CSS, Internal CSS (<style>), External CSS (<link rel='stylesheet'>), color codes, typography, and relative CSS units.
