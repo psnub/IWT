@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 8
+Files Included: Practical_8.html
+
+Aim:
+Prepare an online college course webpage using suitable meta tags, favicon, page title, semantic elements, headings, and basic SEO practices.
+
+Concepts Used / Relevant Details:
+SEO best practices: meta description, meta keywords, viewport meta tag, SVG favicon, semantic structure, and heading hierarchy.
