@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 3
+Files Included: Practical_3.html
+
+Aim:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Concepts Used / Relevant Details:
+Semantic HTML5 layout elements: <header>, <nav>, <main>, <section>, <article>, <aside>, and <footer>.
