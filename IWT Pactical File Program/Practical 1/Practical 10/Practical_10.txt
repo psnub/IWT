@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 10
+Files Included: Practical_10.html
+
+Aim:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Concepts Used / Relevant Details:
+Web accessibility (WCAG 2.1): skip-to-content link, ARIA landmarks and labels, keyboard tabindex navigation, high contrast, and explicit form labels.
