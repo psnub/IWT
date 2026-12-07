@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 7
+Files Included: Practical_7.html
+
+Aim:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Concepts Used / Relevant Details:
+Built-in HTML5 form validation attributes: required, pattern, email, tel, number, min, max, minlength, and maxlength.
