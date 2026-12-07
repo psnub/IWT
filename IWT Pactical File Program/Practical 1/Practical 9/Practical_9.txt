@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 9
+Files Included: Practical_9.html
+
+Aim:
+Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX principles to ensure that the interface is intuitive, consistent, and easy to navigate.
+
+Concepts Used / Relevant Details:
+UI/UX design principles: consistent navigation, visual hierarchy, status feedback banner, KPI cards, and clean form layout.
