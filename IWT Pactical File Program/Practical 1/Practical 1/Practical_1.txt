@@ -1,0 +1,23 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 1
+Files Included: Practical_1.html (DevTools HTTP GET Demo) + Practical_1.txt (Architecture & DevTools Theory)
+
+Aim:
+Explain Client-Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Concepts Used / Relevant Details:
+Client-Server Architecture, HTTP/HTTPS Request-Response lifecycle, HTTP Methods (GET, POST, PUT, DELETE), Browser Developer Tools (Network Tab).
+
+Additional Notes:
+Client-Server Architecture: Client-Server Architecture is a distributed network model where tasks are divided between service providers (Servers) and service requesters (Clients). The client (e.g., Chrome, Safari, Firefox) sends an HTTP request over the network; the web server (e.g., Apache, Nginx) processes the request, fetches data from a database if needed, and returns an HTTP response.
+How It Works: 1. User enters a URL (e.g., https://www.chitkara.edu.in) in the browser.
+2. Browser resolves the domain via DNS and sends an HTTP/HTTPS Request (Request Line, Headers, optional Body).
+3. Server processes the request and returns an HTTP Response (Status Code like 200 OK, Response Headers, and HTML/CSS/JS Body).
+4. Browser parses the response and renders the webpage on screen.
+HTTP vs HTTPS & Methods: HTTP (Port 80) transfers plain text data, whereas HTTPS (Port 443) encrypts traffic using TLS/SSL certificates. Common HTTP methods include GET (retrieve), POST (create), PUT (replace), PATCH (partial update), and DELETE (remove).
+Observing in Browser DevTools: Open Chrome/Safari -> Right-click -> Inspect -> Network tab -> Reload the page -> Click any request (e.g., index.html) to inspect General URL, Request Method, Status Code (200 OK), Request Headers, Response Headers, and Timing.
+Comparison: HTTP vs HTTPS
+Common HTTP Methods
