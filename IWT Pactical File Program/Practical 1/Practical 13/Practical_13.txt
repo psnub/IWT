@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 13
+Files Included: Practical_13.html
+
+Aim:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Concepts Used / Relevant Details:
+CSS Box Model: margin, padding, border, width, height, background, and box-sizing: border-box.
