@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 19
+Files Included: Practical_19.html
+
+Aim:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Concepts Used / Relevant Details:
+Bootstrap 5 UI components: Navbar, Cards, Grid layout, Form controls, and Buttons.
