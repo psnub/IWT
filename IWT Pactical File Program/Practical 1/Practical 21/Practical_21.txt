@@ -1,0 +1,15 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 21
+Files Included: Practical_21.html
+
+Aim:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Concepts Used / Relevant Details:
+Cross-browser testing (Chrome, Safari, Firefox, Edge) and performance optimization (WebP images, lazy loading, minified CSS, video preload='metadata').
+
+Additional Notes:
+Cross-Browser & Optimization Summary: Tested across Chrome, Safari (macOS), Firefox, and Edge at Desktop (1440px), Tablet (768px), and Mobile (375px). Converted heavy PNGs to WebP with loading='lazy', merged and minified CSS into styles.min.css, and set video preload='metadata' to cut initial page weight by over 85%.
