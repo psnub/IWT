@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 17
+Files Included: Practical_17.html
+
+Aim:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Concepts Used / Relevant Details:
+CSS transforms (translateY, scale, rotate), smooth transitions, and @keyframes animations.
