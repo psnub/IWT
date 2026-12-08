@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 14
+Files Included: Practical_14.html
+
+Aim:
+Develop a responsive food menu or product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping, and sizing.
+
+Concepts Used / Relevant Details:
+CSS Flexbox layout: display: flex, flex-wrap, justify-content, align-items, gap, flex-direction, and responsive sizing.
