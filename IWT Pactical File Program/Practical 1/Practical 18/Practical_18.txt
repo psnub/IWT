@@ -1,0 +1,12 @@
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Pradyun Singh
+Roll No.: 2610990863
+Group: G9B
+Practical No.: 18
+Files Included: Practical_18.html
+
+Aim:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Concepts Used / Relevant Details:
+Bootstrap 5 12-column responsive grid system (container, row, col-md-4, col-lg-8) and utility classes.
